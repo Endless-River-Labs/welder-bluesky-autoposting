@@ -1,0 +1,42 @@
+{
+  "name": "welder-bluesky-autoposting",
+  "version": "1.0.0",
+  "description": "Post text, photos, videos and threads to your Bluesky from Claude, schedule them, read replies and answer.",
+  "author": {
+    "name": "Endless River",
+    "email": "hello@weldergtm.com",
+    "url": "https://weldergtm.com"
+  },
+  "homepage": "https://weldergtm.com",
+  "repository": "https://github.com/Endless-River-Labs/welder-bluesky-autoposting",
+  "license": "MIT",
+  "keywords": [
+    "bluesky",
+    "bluesky-autoposting",
+    "bluesky-auto-post",
+    "post-to-bluesky",
+    "bluesky-scheduler",
+    "schedule-bluesky-posts",
+    "bluesky-thread",
+    "bluesky-replies",
+    "reply-to-comments",
+    "bluesky-analytics",
+    "atproto",
+    "alt-text",
+    "text-posts",
+    "microblogging",
+    "personal-brand",
+    "open-source-community",
+    "content-creator",
+    "social-media-autoposting",
+    "social-media-scheduling",
+    "content-calendar",
+    "welder"
+  ],
+  "displayName": "Welder: Bluesky Autoposting",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://weldergtm.com/privacy",
+  "supportUrl": "https://weldergtm.com/support",
+  "documentationUrl": "https://weldergtm.com/docs",
+  "termsOfServiceUrl": "https://weldergtm.com/terms"
+}
